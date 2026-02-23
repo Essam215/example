@@ -1,0 +1,204 @@
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\expenseApp.exe
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\expenseApp.deps.json
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\expenseApp.runtimeconfig.json
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\expenseApp.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\expenseApp.pdb
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Login.g.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\MainWindow.g.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\App.g.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp_MarkupCompile.cache
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp_MarkupCompile.lref
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Login.baml
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\MainWindow.baml
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.g.resources
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.AssemblyInfoInputs.cache
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.AssemblyInfo.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.CoreCompileInputs.cache
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.dll
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\refint\expenseApp.dll
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.pdb
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.genruntimeconfig.cache
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\ref\expenseApp.dll
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Home.g.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Home.baml
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Report.g.cs
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\Report.baml
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Azure.Core.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Azure.Identity.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.ClientModel.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Diagnostics.EventLog.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Memory.Data.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\System.Security.Cryptography.ProtectedData.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\Mai\web API\Repos\expenseApp\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.AssemblyReference.cache
+D:\Mai\web API\Repos\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.Up2Date
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.AssemblyReference.cache
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Home.g.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Login.g.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Report.g.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp_MarkupCompile.cache
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp_MarkupCompile.lref
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\refint\expenseApp.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.pdb
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\expenseApp.exe
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\expenseApp.deps.json
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\expenseApp.runtimeconfig.json
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\expenseApp.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\expenseApp.pdb
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Azure.Core.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Azure.Identity.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Humanizer.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\Mono.TextTemplating.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Memory.Data.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\System.Runtime.Caching.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\bin\Debug\net9.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Home.baml
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Login.baml
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\Report.baml
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.g.resources
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.AssemblyInfoInputs.cache
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.AssemblyInfo.cs
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.CoreCompileInputs.cache
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.csproj.Up2Date
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\expenseApp.genruntimeconfig.cache
+C:\Users\esaameldeen.omasa\Desktop\expenseApp-main\expenseApp-main\expenseApp\obj\Debug\net9.0-windows\ref\expenseApp.dll
